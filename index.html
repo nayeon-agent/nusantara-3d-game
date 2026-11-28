@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nusantara 3D — Simulasi Indonesia</title>
 <link rel="stylesheet" href="src/style.css">
+<link rel="stylesheet" href="src/city.css">
 </head>
 <body>
 <canvas id="scene"></canvas>
@@ -31,6 +32,7 @@
     <div class="bars"><div class="bar"><i id="b-eco"></i></div><div class="bar"><i id="b-hap"></i></div><div class="bar"><i id="b-infra"></i></div></div>
     <div class="dim">Ekonomi · Kebahagiaan · Infrastruktur</div>
   </div>
+  <div id="city-mode-hint"></div>
   <div id="hint">WASD / panah = gerak · Shift = lari · Tarik = putar · Scroll = zoom · Klik provinsi = fokus · 1/2/3 = mode</div>
   <div id="toolbar">
     <button data-mode="explore" class="on">Jelajah</button>
@@ -42,5 +44,6 @@
 
 <script src="vendor/three.min.js"></script>
 <script src="src/game.js"></script>
+<script src="src/city.js"></script>
 </body>
 </html>

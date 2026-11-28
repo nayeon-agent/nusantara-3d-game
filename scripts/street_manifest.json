@@ -1,0 +1,50 @@
+{
+ "jakarta": {
+  "file": "assets/street/jakarta.jpg",
+  "lat": -6.174939,
+  "lon": 106.830457,
+  "id": "796361402",
+  "src": "KartaView",
+  "license": "CC BY-SA 2.0"
+ },
+ "bandung": {
+  "file": "assets/street/bandung.jpg",
+  "lat": -6.917491,
+  "lon": 107.61014,
+  "id": "821771298",
+  "src": "KartaView",
+  "license": "CC BY-SA 2.0"
+ },
+ "medan": {
+  "file": "assets/street/medan.jpg",
+  "lat": 3.595037,
+  "lon": 98.670019,
+  "id": "891666442",
+  "src": "KartaView",
+  "license": "CC BY-SA 2.0"
+ },
+ "yogyakarta": {
+  "file": "assets/street/yogyakarta.jpg",
+  "lat": -7.800002,
+  "lon": 110.380117,
+  "id": "773313862",
+  "src": "KartaView",
+  "license": "CC BY-SA 2.0"
+ },
+ "surabaya": {
+  "file": "assets/street/surabaya.jpg",
+  "lat": -7.249971,
+  "lon": 112.749999,
+  "id": "728468666",
+  "src": "KartaView",
+  "license": "CC BY-SA 2.0"
+ },
+ "denpasar": {
+  "file": "assets/street/denpasar.jpg",
+  "lat": -8.669769,
+  "lon": 115.220042,
+  "id": "712179426",
+  "src": "KartaView",
+  "license": "CC BY-SA 2.0"
+ }
+}

@@ -67,3 +67,29 @@ Script mengunduh 144 tile elevasi zoom-7 + GeoJSON, lalu menulis:
 ## Lisensi
 
 Kode: MIT. Aset turunan: MIT (GeoJSON) + [AWS Terrain Tiles terms](https://registry.opendata.aws/terrain-tiles/) (public-domain-ish open data, atribusi SRTM et al.). three.js: MIT.
+
+
+## Mode Kota (GTA/Sims-like) — baru
+
+Pilih kota di panel **KOTA**, klik **Masuk Kota**. Kamu jalan di kota asli:
+
+- **Gedung & jalan asli** dari OpenStreetMap (Jakarta, Bandung, Yogyakarta, Surabaya, Semarang, Denpasar) — 900 bangunan + 700 ruas jalan per kota, diekstrak dari Overpass OSM.
+- **Karakter** jalan pakai WASD, Shift lari. **30 pedestrian + 14 mobil** bergerak otomatis, tumpukan sampah, minimarket, siklus siang/malam.
+- **Tebak Lokasi**: foto jalan asli dari **KartaView** (bukan Google Street View — ToS Google melarang) — klik pin di mini-peta Indonesia, dapat poin kalau tepat.
+
+### Kenapa bukan Google Maps / Street View?
+
+Google Maps ToS §3.2.3 melarang scraping tile dan pembuatan model 3D dari kontennya. Google Street View ToS melarang mendownload/menyalin/membuat karya turunan dari imagery. Semua visual di game ini pakai data open:
+
+- Terrain: AWS Terrain Tiles (SRTM), public domain
+- Batas provinsi: GeoJSON MIT
+- Gedung/jalan: © OpenStreetMap contributors (ODbL)
+- Foto jalan: © KartaView contributors (CC BY-SA 2.0)
+
+Regenerate aset kota:
+```
+python3 scripts/build_assets.py     # terrain + provinsi
+python3 scripts/build_city_assets.py  # kota (butuh city_<nama>.json dari Overpass)
+```
+
+Kredit lengkap ada di panel game dan file `assets/cities.json`.

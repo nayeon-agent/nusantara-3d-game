@@ -238,6 +238,8 @@
   function onKey(e) {
     var k = e.key.toLowerCase();
     keys[k] = e.type === 'keydown';
+    if (k === 'escape' && window.NusaCity && window.NusaCity.active()) { window.NusaCity.exit(); return; }
+    if (window.NusaCity && window.NusaCity.active()) return;
     if (k === '1') setMode('explore');
     if (k === '2') setMode('economy');
     if (k === '3') setMode('climate');
@@ -276,6 +278,10 @@
   function animate() {
     requestAnimationFrame(animate);
     var dt = Math.min(clock.getDelta(), 0.1);
+    if (window.NusaCity && window.NusaCity.active()) {
+      window.NusaCity.tick(dt, keys);
+      return;
+    }
     updatePlayer(dt);
     updateCamera(dt);
     simulate(dt);
@@ -326,6 +332,9 @@
     .then(function (meta) {
       META = meta; BBOX = meta.bbox; W = meta.size[0]; H = meta.size[1];
       initMeta();
+      fetch('assets/cities.json').then(function (r) { return r.json(); })
+        .then(function (cd) { if (window.NusaCity) window.NusaCity.init(cd); })
+        .catch(function () {});
       loadImage('assets/heightmap.png', function (e1, himg) {
         if (e1) return fail(e1);
         loadImage('assets/provmap.png', function (e2, pimg) {
