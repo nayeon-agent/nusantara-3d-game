@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+html, body { margin:0; padding:0; overflow:hidden; background:#0b1420; color:#e8f3ff;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+#scene { display:block; width:100vw; height:100vh; }
+#hud { position:fixed; inset:0; pointer-events:none; }
+.panel { position:absolute; background:rgba(8,18,30,.78); border:1px solid rgba(120,200,255,.25);
+  border-radius:10px; padding:10px 13px; backdrop-filter:blur(8px); font-size:13px; line-height:1.6; }
+.dim { color:#8aa6bd; font-size:12px; }
+#topbar { top:12px; left:12px; right:12px; padding:8px 14px; font-size:15px; letter-spacing:.5px; }
+#fps { float:right; }
+#stats { top:66px; left:12px; width:210px; }
+#pprops { top:66px; right:12px; width:230px; }
+#pprops b { color:#7fe3a0; }
+.bars { margin-top:8px; }
+.bar { height:6px; background:#1d3346; border-radius:3px; margin:4px 0; overflow:hidden; }
+.bar i { display:block; height:100%; width:0%; background:linear-gradient(90deg,#2bb0ff,#66e5a0); transition:width .4s; }
+#hint { position:absolute; bottom:12px; left:12px; color:#8aa6bd; font-size:12px;
+  background:rgba(8,18,30,.65); padding:6px 10px; border-radius:8px; }
+#toolbar { position:absolute; bottom:12px; right:12px; display:flex; gap:6px; pointer-events:auto; }
+button { background:rgba(12,28,44,.85); color:#cfe7fa; border:1px solid rgba(120,200,255,.3);
+  border-radius:8px; padding:7px 11px; font-size:12px; cursor:pointer; }
+button:hover { border-color:#66c8ff; }
+button.on { background:#14659b; color:#fff; }
+#loading { position:fixed; inset:0; background:#0b1420; display:flex; align-items:center;
+  justify-content:center; z-index:10; transition:opacity .6s; }
+#loading .box { text-align:center; color:#bcdcf3; font-size:15px; }
+#loading .bar { width:260px; height:6px; background:#1d3346; border-radius:3px; margin-top:12px; overflow:hidden; }
+#loading .bar i { display:block; height:100%; width:35%; background:#39a9ff; animation:load 1.2s infinite ease-in-out; }
+@keyframes load { 0%{transform:translateX(-100%)} 100%{transform:translateX(390%)} }

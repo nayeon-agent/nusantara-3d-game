@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nusantara 3D — Simulasi Indonesia</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<canvas id="scene"></canvas>
+<div id="loading"><div class="box">Memuat peta Nusantara...<div class="bar"><i></i></div></div></div>
+
+<div id="hud">
+  <div class="panel" id="topbar">
+    <b>NUSANTARA 3D</b> <span class="dim">• simulasi Indonesia</span>
+    <span id="fps" class="dim"></span>
+  </div>
+  <div class="panel" id="stats">
+    <div><span class="dim">Lokasi</span> <b id="s-loc">Laut Jawa</b></div>
+    <div><span class="dim">Koordinat</span> <span id="s-coord">-6.20, 106.80</span></div>
+    <div><span class="dim">Ketinggian</span> <span id="s-elev">0 m</span></div>
+    <div><span class="dim">Cuaca</span> <span id="s-weather">Cerah</span></div>
+    <div><span class="dim">Waktu</span> <span id="s-time">06:00</span></div>
+    <div><span class="dim">Mode</span> <span id="s-mode">Jelajah</span></div>
+  </div>
+  <div class="panel" id="pprops">
+    <div><span class="dim">Provinsi</span> <b id="p-name">—</b></div>
+    <div><span class="dim">Populasi (sim)</span> <span id="p-pop">—</span></div>
+    <div><span class="dim">Luas</span> <span id="p-area">—</span></div>
+    <div><span class="dim">Puncak</span> <span id="p-peak">—</span></div>
+    <div class="bars"><div class="bar"><i id="b-eco"></i></div><div class="bar"><i id="b-hap"></i></div><div class="bar"><i id="b-infra"></i></div></div>
+    <div class="dim">Ekonomi · Kebahagiaan · Infrastruktur</div>
+  </div>
+  <div id="hint">WASD / panah = gerak · Shift = lari · Tarik = putar · Scroll = zoom · Klik provinsi = fokus · 1/2/3 = mode</div>
+  <div id="toolbar">
+    <button data-mode="explore" class="on">Jelajah</button>
+    <button data-mode="economy">Ekonomi</button>
+    <button data-mode="climate">Iklim</button>
+    <button id="btn-camera">Kamera: Orbit</button>
+  </div>
+</div>
+
+<script src="vendor/three.min.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
